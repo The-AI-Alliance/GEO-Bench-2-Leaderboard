@@ -1,0 +1,21 @@
+dataset,Metric,test metric,mlflow_run_name,mlflow_run_id,mlflow_run_status,Seed,experiment_id,experiment_name,index,batch_size,lr,decoder,backbone,early_stop_patience,n_trials,partition_name,data_percentages,batch_size_selection,weight_decay,partition name,frozen_or_full_ft
+so2sat,Overall_Accuracy,0.6551724137931034,so2sat_0,,FINISHED,0,,frozen_ngalaxy_b_so2sat,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+so2sat,Overall_Accuracy,0.6632860040567952,so2sat_1,,FINISHED,1,,frozen_ngalaxy_b_so2sat,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+so2sat,Overall_Accuracy,0.6602434077079108,so2sat_2,,FINISHED,2,,frozen_ngalaxy_b_so2sat,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+so2sat,Overall_Accuracy,0.6572008113590264,so2sat_3,,FINISHED,3,,frozen_ngalaxy_b_so2sat,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+so2sat,Overall_Accuracy,0.6490872210953347,so2sat_4,,FINISHED,4,,frozen_ngalaxy_b_so2sat,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+forestnet,Overall_Accuracy,0.48841893252769386,forestnet_0,,FINISHED,0,,frozen_ngalaxy_b_forestnet,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+forestnet,Overall_Accuracy,0.48439073514602216,forestnet_1,,FINISHED,1,,frozen_ngalaxy_b_forestnet,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+forestnet,Overall_Accuracy,0.48036253776435045,forestnet_2,,FINISHED,2,,frozen_ngalaxy_b_forestnet,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+forestnet,Overall_Accuracy,0.4954682779456193,forestnet_3,,FINISHED,3,,frozen_ngalaxy_b_forestnet,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+forestnet,Overall_Accuracy,0.486404833836858,forestnet_4,,FINISHED,4,,frozen_ngalaxy_b_forestnet,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+treesatai,Multilabel_F1_Score,0.2848526083085205,treesatai_0,,FINISHED,0,,frozen_ngalaxy_b_treesatai,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+treesatai,Multilabel_F1_Score,0.30212590779947207,treesatai_1,,FINISHED,1,,frozen_ngalaxy_b_treesatai,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+treesatai,Multilabel_F1_Score,0.29537573673867873,treesatai_2,,FINISHED,2,,frozen_ngalaxy_b_treesatai,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+treesatai,Multilabel_F1_Score,0.29594849556357344,treesatai_3,,FINISHED,3,,frozen_ngalaxy_b_treesatai,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+treesatai,Multilabel_F1_Score,0.30196890372217666,treesatai_4,,FINISHED,4,,frozen_ngalaxy_b_treesatai,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+benv2,Multilabel_F1_Score,0.6123983374694318,benv2_0,,FINISHED,0,,frozen_ngalaxy_b_benv2,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+benv2,Multilabel_F1_Score,0.6234228908796182,benv2_1,,FINISHED,1,,frozen_ngalaxy_b_benv2,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+benv2,Multilabel_F1_Score,0.6129703533638328,benv2_2,,FINISHED,2,,frozen_ngalaxy_b_benv2,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+benv2,Multilabel_F1_Score,0.6108748632584448,benv2_3,,FINISHED,3,,frozen_ngalaxy_b_benv2,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
+benv2,Multilabel_F1_Score,0.6321336766238025,benv2_4,,FINISHED,4,,frozen_ngalaxy_b_benv2,0,256,0.001,Linear,NGalaxy-B,10,1,default,100,fixed,0.0001,100%,frozen
