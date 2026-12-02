@@ -1,0 +1,21 @@
+dataset,Metric,experiment_name,partition name,backbone,decoder,batch_size_selection,frozen_or_full_ft,early_stop_patience,n_trials,Seed,data_percentages,batch_size,weight_decay,lr,test metric
+benv2,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,0,100,32,0.01,2.2652750983316843e-05,0.758365273475647
+benv2,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,1,100,32,0.01,2.2652750983316843e-05,0.759175181388855
+benv2,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,2,100,32,0.01,2.2652750983316843e-05,0.7609747648239136
+benv2,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,3,100,32,0.01,2.2652750983316843e-05,0.7609619498252869
+benv2,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,4,100,32,0.01,2.2652750983316843e-05,0.7559645771980286
+forestnet,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,0,100,32,0.01,1.5356783810433874e-06,0.5981873273849487
+forestnet,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,1,100,32,0.01,1.5356783810433874e-06,0.5921450257301331
+forestnet,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,2,100,32,0.01,1.5356783810433874e-06,0.5961732268333435
+forestnet,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,3,100,32,0.01,1.5356783810433874e-06,0.5971802473068237
+forestnet,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,4,100,32,0.01,1.5356783810433874e-06,0.5911379456520081
+so2sat,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,0,100,8,0.01,1.0796189417955638e-05,0.6196754574775696
+so2sat,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,1,100,8,0.01,1.0796189417955638e-05,0.587221086025238
+so2sat,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,2,100,8,0.01,1.0796189417955638e-05,0.5851926803588867
+so2sat,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,3,100,8,0.01,1.0796189417955638e-05,0.6237322688102722
+so2sat,Overall_Accuracy,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,4,100,8,0.01,1.0796189417955638e-05,0.6004056930541992
+treesatai,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,0,100,8,0.01,8.126986849755232e-06,0.6390064358711243
+treesatai,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,1,100,8,0.01,8.126986849755232e-06,0.6366713643074036
+treesatai,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,2,100,8,0.01,8.126986849755232e-06,0.6376068592071533
+treesatai,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,3,100,8,0.01,8.126986849755232e-06,0.6469177603721619
+treesatai,Multilabel_F1_Score,cls_l_v1_satlyst_ms_convnext_large,100%,satlyst_ms_convnext_large,Linear,optimized,full_ft,10,16,4,100,8,0.01,8.126986849755232e-06,0.6375620365142822

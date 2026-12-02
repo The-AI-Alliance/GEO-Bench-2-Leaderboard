@@ -1,0 +1,15 @@
+{
+  "Paper Link": "N/A",
+  "Code Repository Link ": "https://github.com/satlyst/ms-convnext-geobench2",
+  "License": "Apache-2.0",
+  "Number of HPO trials": "16 (10 for detection and instance segmentation)",
+  "Additional information about submission": "Full fine-tuning under the GEO-Bench-2 protocol: Optuna TPE over learning rate (1e-6 to 1e-3) and batch size (8, 16, 32), best validation setting repeated with 5 seeds; AdamW, weight decay 0.01, up to 50 epochs, early stopping patience 10. Inputs are standardised per band with training-split statistics. Classification capability only (benv2, so2sat, forestnet, treesatai). Datasets are read with the unmodified geobench_v2 loaders (The-AI-Alliance/GEO-Bench-2 main, commit d7ae6aa). All four TreeSatAI aerial bands are used, so the band-order issue reported in The-AI-Alliance/GEO-Bench-2 #139 only changes which pretrained kernel initialises which band. For benv2, one of the 16 search trials was re-registered by hand after a scheduler fault; it was not the selected setting.",
+  "Comments on new models in submission": "ConvNeXt-L pretrained on ImageNet-22k (timm convnext_large.fb_in22k) with its first layer inflated to all input bands (RGB kernels repeated cyclically) and attention pooling over dates for multi-date inputs. No additional pretraining.",
+  "New model info": [
+    {
+      "model_display_name": "MS-ConvNeXt-L (Satlyst)",
+      "model_size": "230M",
+      "unique_backbone_key": "satlyst_ms_convnext_large"
+    }
+  ]
+}
