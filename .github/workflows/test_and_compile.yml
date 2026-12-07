@@ -55,11 +55,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install flake8 pytest pytest-cov
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-      - name: Validate new submissions
+      - name: Validate new submissions. 
         run: python -m utils.input_validation
       - name: Compile all results
         run: python -m utils.compile_results
       - name: Add results
+        if: github.event_name == 'push'
         run: |
           git config --global user.name 'naomi-simumba'
           git config --global user.email 'naomi-simumba@users.noreply.github.com'
