@@ -1,0 +1,15 @@
+{
+  "Paper Link": "N/A",
+  "Code Repository Link ": "N/A",
+  "License": "Apache-2.0",
+  "Number of HPO trials": "16 (10 for detection and instance segmentation)",
+  "Additional information about submission": "Full fine-tuning under the GEO-Bench-2 protocol: Optuna TPE over learning rate (1e-6 to 1e-3) and batch size (8, 16, 32), best validation setting repeated with 5 seeds; AdamW, weight decay 0.01, up to 50 epochs, early stopping patience 10. Inputs are standardised per band with training-split statistics. Core capability (all 12 Core datasets). Datasets are read with the unmodified geobench_v2 loaders (The-AI-Alliance/GEO-Bench-2 main, commit d7ae6aa). For everwatch and substation (10 search trials each), interrupted trials were marked failed and re-run, so each search has 10 completed trials.",
+  "Comments on new models in submission": "ConvNeXt-XL pretrained on ImageNet-22k (timm convnext_xlarge.fb_in22k) with its first layer inflated to all input bands (RGB kernels repeated cyclically) and attention pooling over dates for multi-date inputs. No additional pretraining.",
+  "New model info": [
+    {
+      "model_display_name": "MS-ConvNeXt-XL (Satlyst)",
+      "model_size": "350M",
+      "unique_backbone_key": "satlyst_ms_convnext_xlarge"
+    }
+  ]
+}
