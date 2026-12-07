@@ -1,0 +1,16 @@
+{
+ "Paper Link": "",
+ "Code Repository Link ": "",
+ "License": "N/A",
+ "Number of HPO trials": "1",
+ "Number of repeated seeds trials": "5",
+ "Additional information about submission": "Frozen backbone (NGalaxy-B, a 114M ViT geospatial foundation model) with a trained linear classification head. Features are extracted once from the frozen encoder; a linear head is trained under 5 seeds per dataset. Covers the Classification capability dimension.",
+ "Comments on new models in submission": "NGalaxy-B: geospatial foundation model, ViT encoder, embedding dim 768.",
+ "New model info": [
+  {
+   "model_display_name": "NGalaxy-B",
+   "model_size": "114M",
+   "unique_backbone_key": "NGalaxy-B"
+  }
+ ]
+}
