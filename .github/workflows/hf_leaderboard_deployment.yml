@@ -22,4 +22,6 @@ jobs:
       - name: Push to huggingface main leaderboard
         env:
           HF_TOKEN: ${{ secrets.MAIN_EXT_HF_GEOBENCH }}
-        run: git push https://test-gb:$HF_TOKEN@huggingface.co/spaces/aialliance/GEO-Bench-2-Leaderboard main
+        run: |
+          git lfs fetch --all origin
+          git push https://test-gb:$HF_TOKEN@huggingface.co/spaces/aialliance/GEO-Bench-2-Leaderboard main
