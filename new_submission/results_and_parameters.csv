@@ -1,0 +1,26 @@
+dataset,Metric,experiment_name,partition name,backbone,decoder,batch_size_selection,frozen_or_full_ft,early_stop_patience,n_trials,Seed,data_percentages,batch_size,weight_decay,lr,test metric
+spacenet2,Multiclass_Jaccard_Index,thor_base_frozen_spacenet2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,205,100,8,0.01,0.0003142880890840109,0.801404
+spacenet2,Multiclass_Jaccard_Index,thor_base_frozen_spacenet2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,913,100,8,0.01,0.0003142880890840109,0.802378
+spacenet2,Multiclass_Jaccard_Index,thor_base_frozen_spacenet2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,1829,100,8,0.01,0.0003142880890840109,0.798371
+spacenet2,Multiclass_Jaccard_Index,thor_base_frozen_spacenet2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2007,100,8,0.01,0.0003142880890840109,0.799272
+spacenet2,Multiclass_Jaccard_Index,thor_base_frozen_spacenet2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2254,100,8,0.01,0.0003142880890840109,0.800284
+spacenet7,Multiclass_Jaccard_Index,thor_base_frozen_spacenet7,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,205,100,8,0.01,0.0003142880890840109,0.487204
+spacenet7,Multiclass_Jaccard_Index,thor_base_frozen_spacenet7,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,913,100,8,0.01,0.0003142880890840109,0.485802
+spacenet7,Multiclass_Jaccard_Index,thor_base_frozen_spacenet7,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,1829,100,8,0.01,0.0003142880890840109,0.493561
+spacenet7,Multiclass_Jaccard_Index,thor_base_frozen_spacenet7,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2007,100,8,0.01,0.0003142880890840109,0.48566
+spacenet7,Multiclass_Jaccard_Index,thor_base_frozen_spacenet7,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2254,100,8,0.01,0.0003142880890840109,0.484723
+flair2,Multiclass_Jaccard_Index,thor_base_frozen_flair2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,205,100,32,0.01,0.0001426982807557412,0.370546
+flair2,Multiclass_Jaccard_Index,thor_base_frozen_flair2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,913,100,32,0.01,0.0001426982807557412,0.343141
+flair2,Multiclass_Jaccard_Index,thor_base_frozen_flair2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,1829,100,32,0.01,0.0001426982807557412,0.357363
+flair2,Multiclass_Jaccard_Index,thor_base_frozen_flair2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2007,100,32,0.01,0.0001426982807557412,0.368683
+flair2,Multiclass_Jaccard_Index,thor_base_frozen_flair2,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2254,100,32,0.01,0.0001426982807557412,0.354878
+dynamic_earthnet,Multiclass_Jaccard_Index,thor_base_frozen_dynamic_earthnet,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,205,100,8,0.01,0.000246028062651459,0.315569
+dynamic_earthnet,Multiclass_Jaccard_Index,thor_base_frozen_dynamic_earthnet,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,913,100,8,0.01,0.000246028062651459,0.301388
+dynamic_earthnet,Multiclass_Jaccard_Index,thor_base_frozen_dynamic_earthnet,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,1829,100,8,0.01,0.000246028062651459,0.298799
+dynamic_earthnet,Multiclass_Jaccard_Index,thor_base_frozen_dynamic_earthnet,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2007,100,8,0.01,0.000246028062651459,0.299084
+dynamic_earthnet,Multiclass_Jaccard_Index,thor_base_frozen_dynamic_earthnet,100%,thor_v1_base,UNetDecoder,HPO,frozen,10,16,2254,100,8,0.01,0.000246028062651459,0.284529
+treesatai,Multilabel_F1_Score,thor_base_frozen_treesatai,100%,thor_v1_base,MLPDecoder,HPO,frozen,10,16,205,100,8,0.01,0.0003142880890840109,0.142955
+treesatai,Multilabel_F1_Score,thor_base_frozen_treesatai,100%,thor_v1_base,MLPDecoder,HPO,frozen,10,16,913,100,8,0.01,0.0003142880890840109,0.151489
+treesatai,Multilabel_F1_Score,thor_base_frozen_treesatai,100%,thor_v1_base,MLPDecoder,HPO,frozen,10,16,1829,100,8,0.01,0.0003142880890840109,0.154403
+treesatai,Multilabel_F1_Score,thor_base_frozen_treesatai,100%,thor_v1_base,MLPDecoder,HPO,frozen,10,16,2007,100,8,0.01,0.0003142880890840109,0.150717
+treesatai,Multilabel_F1_Score,thor_base_frozen_treesatai,100%,thor_v1_base,MLPDecoder,HPO,frozen,10,16,2254,100,8,0.01,0.0003142880890840109,0.149025

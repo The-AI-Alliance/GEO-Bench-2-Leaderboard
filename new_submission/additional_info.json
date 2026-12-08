@@ -1,0 +1,15 @@
+{
+  "Paper Link": "https://arxiv.org/abs/2601.16011",
+  "Code Repository Link ": "https://huggingface.co/FM4CS/THOR-1.0-base",
+  "License": "Apache 2.0",
+  "Number of HPO trials": "16",
+  "Additional information about submission": "THOR-V1-Base frozen encoder evaluation on GEO-Bench-2 Under 10m Resolution datasets. Evaluation uses UNet decoder with frozen backbone, 16 Optuna HPO trials (TPE sampler) optimizing lr and batch_size (weight_decay=0.01 fixed), followed by 5-seed evaluation with best hyperparameters. Early stopping patience of 10, max 50 epochs.",
+  "Comments on new models in submission": "THOR is a FlexiViT-based multi-sensor foundation model pretrained on Sentinel-1, Sentinel-2, and Sentinel-3 data. This submission evaluates THOR-V1-Base (86M params) in frozen encoder mode on VHR datasets to assess Sentinel-pretrained feature transferability to high-resolution tasks.",
+  "New model info": [
+    {
+      "model_display_name": "THOR-V1-Base",
+      "model_size": "86M",
+      "unique_backbone_key": "thor_v1_base"
+    }
+  ]
+}
