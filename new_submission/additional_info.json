@@ -1,0 +1,15 @@
+{
+  "Paper Link": "N/A",
+  "Code Repository Link ": "N/A",
+  "License": "Apache-2.0",
+  "Number of HPO trials": "16 (10 for detection and instance segmentation)",
+  "Additional information about submission": "Full fine-tuning under the GEO-Bench-2 protocol: Optuna TPE over learning rate (1e-6 to 1e-3) and batch size (8, 16, 32), best validation setting repeated with 5 seeds; AdamW, weight decay 0.01, up to 50 epochs, early stopping patience 10. Inputs are standardised per band with training-split statistics. As noted by the maintainers in The-AI-Alliance/GEO-Bench-2#138, earlier entries received un-normalised CloudSen12 inputs from the loader, so our cloudsen12 results are not strictly comparable with them. This submission covers all 19 datasets: the 12 Core datasets, whose rows are identical to our merged Core submission (results/cc6f0fce-5665-4a71-a29b-ee6a5307095a), plus caffe, dynamic_earthnet, forestnet, nzcattle, pastis_r, so2sat and spacenet2. Datasets are read with the unmodified geobench_v2 loaders (The-AI-Alliance/GEO-Bench-2 main, commit d7ae6aa). For everwatch and substation (10 search trials each), interrupted trials were marked failed and re-run, so each search has 10 completed trials. For dynamic_earthnet, two of the five repeated runs reached non-finite training losses under 16-bit mixed precision after their best-validation epoch; each reported test metric is from the best-validation checkpoint saved before that. For pastis_r three settings differ from the other datasets, all fixed before any test result was computed: (1) the input is upsampled by a factor of 2 before the backbone (chosen on validation in a 5-epoch pilot comparing factors 1, 2 and 4; not applied to everwatch, nzcattle or substation); (2) the batch-size search covers 8 and 16 only, because batch size 32 with seven dates at this resolution does not fit in the GPU memory available to one run; (3) the 10-trial search was run as two independent 5-trial studies on two machines and merged before the best validation setting was selected (lr 9.42e-05, batch size 8).",
+  "Comments on new models in submission": "ConvNeXt-XL pretrained on ImageNet-22k (timm convnext_xlarge.fb_in22k) with its first layer inflated to all input bands (RGB kernels repeated cyclically) and attention pooling over dates for multi-date inputs. No additional pretraining.",
+  "New model info": [
+    {
+      "model_display_name": "MS-ConvNeXt-XL (Satlyst)",
+      "model_size": "350M",
+      "unique_backbone_key": "satlyst_ms_convnext_xlarge"
+    }
+  ]
+}
