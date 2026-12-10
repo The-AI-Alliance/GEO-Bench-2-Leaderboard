@@ -64,6 +64,11 @@ pastis,Multiclass_Jaccard_Index,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satly
 pastis,Multiclass_Jaccard_Index,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,UNet,optimized,full_ft,10,16,2,100,16,0.01,0.000357348508815054,0.4894382357597351
 pastis,Multiclass_Jaccard_Index,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,UNet,optimized,full_ft,10,16,3,100,16,0.01,0.000357348508815054,0.3824704587459564
 pastis,Multiclass_Jaccard_Index,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,UNet,optimized,full_ft,10,16,4,100,16,0.01,0.000357348508815054,0.45340102910995483
+pastis_r,test_test_segm_map,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,mask-rcnn,optimized,full_ft,10,10,0,100,8,0.01,9.421096842686892e-05,0.1730530709028244
+pastis_r,test_test_segm_map,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,mask-rcnn,optimized,full_ft,10,10,1,100,8,0.01,9.421096842686892e-05,0.1681109070777893
+pastis_r,test_test_segm_map,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,mask-rcnn,optimized,full_ft,10,10,2,100,8,0.01,9.421096842686892e-05,0.17339201271533966
+pastis_r,test_test_segm_map,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,mask-rcnn,optimized,full_ft,10,10,3,100,8,0.01,9.421096842686892e-05,0.16891635954380035
+pastis_r,test_test_segm_map,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,mask-rcnn,optimized,full_ft,10,10,4,100,8,0.01,9.421096842686892e-05,0.17265494167804718
 so2sat,Overall_Accuracy,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,Linear,optimized,full_ft,10,16,0,100,8,0.01,0.000538596419294644,0.5841785073280334
 so2sat,Overall_Accuracy,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,Linear,optimized,full_ft,10,16,1,100,8,0.01,0.000538596419294644,0.587221086025238
 so2sat,Overall_Accuracy,core_xl_v1_satlyst_ms_convnext_xlarge,100%,satlyst_ms_convnext_xlarge,Linear,optimized,full_ft,10,16,2,100,8,0.01,0.000538596419294644,0.5811359286308289
